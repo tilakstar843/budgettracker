@@ -10,3 +10,5 @@ const nextConfig = {
 }
 
 export default nextConfig
+basePath: '/budgettracker',
+assetPrefix: '/budgettracker/',
