@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
+  basePath: '/budgettracker',
   typescript: {
     ignoreBuildErrors: true,
   },
@@ -10,5 +11,3 @@ const nextConfig = {
 }
 
 export default nextConfig
-basePath: '/budgettracker',
-assetPrefix: '/budgettracker/',
